@@ -1,6 +1,6 @@
 cask "slashbar" do
-  version "0.5.2"
-  sha256 "1659b298fbbf4cbf71abe1559298d5c4c692221eb8a98f7a1c9d85592465a1d4"
+  version "0.5.3"
+  sha256 "941fbe528d4ead67c76cda2c04a5fbca6860af43bf12b33366a09cb60dd06427"
 
   url "https://github.com/harun-yardimci/slashbar/releases/download/v#{version}/Slashbar.dmg",
       verified: "github.com/harun-yardimci/slashbar/"
